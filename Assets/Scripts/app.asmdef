@@ -1,0 +1,17 @@
+{
+    "name": "app",
+    "rootNamespace": "",
+    "references": [
+        "GUID:7813bb1a34595ff46b8b767823c51cc8",
+        "GUID:7813bb1a34595ff46b8b767823c51cc8"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
